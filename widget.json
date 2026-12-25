@@ -1,0 +1,27 @@
+{
+  "skill": "e73a1e9e.fa20aed0",
+  "harness": "1.1",
+  "name": "ذِكر اليوم",
+  "prompt": "ويدجت «ذِكر اليوم»: أذكار الصباح وأذكار المساء من حصن المسلم مع آية الكرسي والإخلاص والفلق والناس، وستة أذكار وقت الظهر. يتبدل بروحه الصبح والظهر والمسا. تحت كل ذكر مصدره وكم مرة يُقال، مع عداد للتكرار. زر «قرأته» يعدّ ويُظهر علامة صح، وزر «التالي» ينقل للذكر اللي بعده. تدرج موف ووردي، خط النظام بوزن متوسط، من اليمين لليسار، وواضح على المظهر الشفاف. نسخة لشاشة القفل للنصوص القصيرة.",
+  "look": {
+    "level": 1,
+    "style": "Side page",
+    "idea": "The next dhikr of this part of the day",
+    "hero": "The text itself, large, centered and whole",
+    "archetype": "headline",
+    "palette": "sunset plum to dusty rose, white ink, translucent capsules",
+    "type": "default"
+  },
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "clock",
+      "origin": "asked",
+      "words": "يتبدل بروحه الصبح والظهر والمسا",
+      "every": 240
+    }
+  ]
+}
